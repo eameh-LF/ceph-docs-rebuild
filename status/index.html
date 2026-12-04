@@ -166,68 +166,118 @@
 </style>
 <style>
   .prose ol{margin:0;padding-left:1.2rem;display:grid;gap:.45rem}
+  .prose ul{margin:0 0 1rem;padding-left:1.2rem;display:grid;gap:.45rem}
 </style>
 </head>
 <body>
 <div class="wrap">
   <header class="mast">
-    <div class="eyebrow">Ceph documentation · Progress · 26 November 2026</div>
+    <div class="eyebrow">Ceph documentation · Progress · 3 December 2026</div>
     <h1>Where the <span class="v">rebuild</span> stands</h1>
     <div class="meta">
-      <span><b>Updated</b> 26 November 2026</span>
-      <span><b>The plan</b> unchanged: see the <a href="../">proposal</a> and the <a href="../door-map/">door map</a></span>
+      <span><b>Updated</b> 4 December 2026</span>
+      <span><b>The plan:</b> dates revised on 3 December 2026, see the <a href="../">proposal</a> and the <a href="../door-map/">door map</a></span>
     </div>
   </header>
-  <p class="intro">This page tracks progress on the rebuild. The plan itself lives in the <a href="../">proposal</a>; it does not change when this page does.</p>
+  <p class="intro">This page tracks progress on the rebuild. The plan itself lives in the <a href="../">proposal</a>, and its dates were revised on 3 December 2026.</p>
+
+  <section id="revised-dates">
+    <div class="shead"><span class="n"></span><h2>Revised dates (3 December 2026)</h2></div>
+    <div class="prose">
+      <p><b>What slipped.</b> The rebuild is well behind the dates in the proposal. The new dates are three or four months later for steps 1, 2 and 4, and about 22 months later for the long rewrites in step 3. Step 1 was due at the end of October, and two of its seven door pages exist. Step 2 was due to finish this month, and three of the 43 Block pages are in the new shape.</p>
+      <p><b>Why.</b> The main reason is mine. From mid-October I set out to check and correct every page in Operate and Block before reshaping any of them. That was a second pass the plan did not have. From Deploy onwards I also rewrote pages that needed only a new home and some metadata. The checks found at least 680 errors on live pages, at least 123 of them harmful, but only five pages reached the new shape after 13 October.</p>
+      <p><b>What changes.</b> From now on I keep to the proposal's own split, and work in one pass. The proposal said: "About 90 need rewriting; the other 528 need a new home and some metadata."</p>
+      <ul>
+        <li>I rewrite only the pages the door map marks for rewriting. Two pages I wrote in full before this change stay full rewrites: the kernel module page and the page on converting a cluster. The map counted 90 without naming them. Read from its own marks, the list is about 100 pages, and 90 are still to do. I take five to eight related pages at a time, counting a long page as its parts once it splits. I check them against the source, correct them and reshape them in one PR, following the four Block worked examples. Each group gets one combined check before review and one live check after it merges. A page that splits keeps its old address, so links keep working. Correction-only PRs stop, except for a harmful error found outside the group in hand.</li>
+        <li>Every other page, 517 on main today, gains its door, its page type and a one-line description, about 30 pages to a PR, with its text left as it is. File and Object have never been checked, so each gets one short scan for harmful errors only, meaning a command or step that fails or does damage. The fixes go up as one small PR per section.</li>
+        <li>I keep no more than four of my PRs open on main at once, drafts and correction PRs included, and I open each new one ready for review. I answer review comments within two working days. I set aside one fixed day a week for side work, such as reviews of other people's PRs, release-branch copies and reporting.</li>
+      </ul>
+      <p>Two correction PRs went up before this change, <a href="https://github.com/ceph/ceph/pull/72867">72867</a> and <a href="https://github.com/ceph/ceph/pull/74798">74798</a>, and I will see them through.</p>
+      <p><b>What I no longer do.</b> I no longer check every page against the source before I touch it. That was the second pass. A page now gets a full check only when it is rewritten. By the end, about 193 of the 616 door map pages will have had one, against 131 so far. Describing a page does not include a check against the source, so this page counts pages described separately from pages rewritten. Today 22 door map pages are rewritten and nine are described. I have also written six new pages.</p>
+      <p>Some of the proposal's other promises change. No page moves behind a redirect: each stays where it is and is listed under its door. The iSCSI pages keep their warning until the gateway leaves the code, instead of becoming one retirement page now. The page shape check in the build is dropped. Merging the upgrade steps, publishing options and commands as data, and reference generated from the code are deferred, with no date yet. Each step in the proposal's rollout names its changes.</p>
+      <p><b>New dates.</b></p>
+    </div>
+    <div class="tw">
+      <table>
+        <thead><tr><th>Step</th><th>In the proposal</th><th>Now</th><th>Later by</th></tr></thead>
+        <tbody>
+          <tr><td>1. The new front door</td><td>Sep to Oct 2026</td><td>By 28 February 2027</td><td>Four months</td></tr>
+          <tr><td>2. First service rebuilt: Block</td><td>Nov to Dec 2026</td><td>By 31 March 2027</td><td>Three months</td></tr>
+          <tr><td>3. The rest of the services and Operate</td><td>Q1 2027</td><td>Other pages described, and File and Object scanned, by 31 May 2027. Marked pages rewritten by 31 January 2029.</td><td>Two months, and about 22 months for the rewrites</td></tr>
+          <tr><td>4. Finish and lock it in</td><td>Q2 2027</td><td>By 31 October 2027</td><td>Four months</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="prose">
+      <p>Step 4 now ends before the rewrites in step 3, as the sidebar, the build check and the index need pages described, not rewritten.</p>
+      <p>The rewriting dates assume 3,000 lines of old text rewritten a month. From mid-September to mid-October I managed 3,400 to 4,000 a month, but the pages left are about three times as long on average, and most have never been checked. The description dates assume 10 pages a working day, which I have not yet timed. Both assume four days a week on the plan, with December and August as half months. Each date has a margin of two to five weeks, and time saved early carries forward. Since late November, side work has taken a third or more of my time, so these dates hold only if I keep it to one day a week. At a third, every date from step 2 slips, and the end moves to about May 2029. At half, it moves out by more than a year.</p>
+      <p><b>Checkpoint.</b> On 15 February 2027, once the first description batch and the first Block group have merged, I measure what they took. I also measure how much of my time went to side work, and how long PRs waited for a first review. Then I reset every later date once, in either direction, and put the new dates here by 28 February 2027. Both samples are Block pages checked in November, so I also time the first File batch in April and the first troubleshooting group in the autumn. If either runs more than a quarter slower, I say so here, with the dates it moves.</p>
+      <p><b>What you will see.</b></p>
+      <ul>
+        <li>By 28 February 2027: each of the seven ways in on docs.ceph.com opens a door page, and Troubleshoot opens one page that takes you from a symptom to the page that deals with it.</li>
+        <li>By 31 March 2027: every Block page is listed on the Block page with a line on what it is for, and carries that line as its description. The long ones are split, one task per page, and Block has a troubleshooting page. The contributor guide carries a checklist for writing a page the same way.</li>
+        <li>By 31 May 2027: every page in Deploy, Operate, Block, File, Object, Kubernetes and Troubleshoot is listed on its door or service page with a line on what it is for. File and Object open on pages grouped by what the reader is doing, and the harmful errors the scans find are fixed.</li>
+        <li>By 31 October 2027: seven doors in the sidebar instead of 25 entries, and a page type and a one-line description on every page apart from about 60 still to be rewritten. The site serves an index of every page and a plain-text copy of each, and the build stops a new page without a type or description.</li>
+        <li>Then the long pages, one task per page: the troubleshooting pages by 31 December 2027, Operate with an OSD management guide by 30 June 2028, File by 31 October 2028 and Object by 31 January 2029.</li>
+      </ul>
+      <p>This page is now updated once a month. The revised steps are in the proposal's rollout, and I would like to walk the docs team through the marked pages and these dates in December or early January.</p>
+      <p><em>Figures checked on 3 December 2026 against ceph/ceph main at a468e45a971.</em></p>
+    </div>
+  </section>
 
   <div class="strip">
-    <div><b>42</b>pull requests merged</div>
-    <div><b>17</b>open, 8 of them drafts</div>
-    <div><b>34</b>pages in the new shape on main</div>
-    <div><b>54 of 72</b>Operate pages checked</div>
+    <div><b>57</b>pull requests merged</div>
+    <div><b>7</b>open, 2 of them drafts</div>
+    <div><b>22</b>pages rewritten, plus six new</div>
+    <div><b>9</b>pages described</div>
   </div>
 
   <section>
     <div class="steps">
-      <div class="step">
-        <div class="when">Step 1 · Sep to Oct 2026</div>
+      <div class="step now">
+        <div class="when">Step 1 · Sep 2026 to Feb 2027</div>
         <div>
           <h3>The new front door: mostly done</h3>
           <ul>
             <li>The landing page offers seven ways in, each pointing at the pages where they already sit. Every existing link still works.</li>
-            <li>Door 1, Start Here, is rebuilt and live: 22 pages (<a href="https://github.com/ceph/ceph/pull/71882">PR 71882</a>, with a follow-up in <a href="https://github.com/ceph/ceph/pull/72214">72214</a>).</li>
-            <li>Door 2, Deploy, is mostly in. The install pages are live (four PRs and a follow-up, <a href="https://github.com/ceph/ceph/pull/72564">72564</a>). So are the corrected cephadm install and upgrade pages (<a href="https://github.com/ceph/ceph/pull/72639">72639</a>) and the rewritten client setup and compatibility pages (<a href="https://github.com/ceph/ceph/pull/72641">72641</a>). Two rewrites are still drafts: deploying a new cluster (<a href="https://github.com/ceph/ceph/pull/72729">72729</a>) and converting a cluster to cephadm (<a href="https://github.com/ceph/ceph/pull/72640">72640</a>).</li>
-            <li>Still to do: door pages for Operate, Storage services, Troubleshoot, Reference and Develop; one troubleshooting hub; the five-part headings inside each service.</li>
-            <li>On hold: the build change that adds an index and a plain-text copy of each page.</li>
+            <li>Door 1, Start Here, is live (<a href="https://github.com/ceph/ceph/pull/71882">PR 71882</a>, with a follow-up in <a href="https://github.com/ceph/ceph/pull/72214">72214</a>). That change rewrote seven pages, described the nine architecture pages and added six new ones.</li>
+            <li>Door 2, Deploy, is mostly in. The install pages are live (four PRs and a follow-up, <a href="https://github.com/ceph/ceph/pull/72564">72564</a>). So are the corrected cephadm install and upgrade pages (<a href="https://github.com/ceph/ceph/pull/72639">72639</a>) and the rewritten client setup and compatibility pages (<a href="https://github.com/ceph/ceph/pull/72641">72641</a>). Two rewrites are still drafts: deploying a new cluster (<a href="https://github.com/ceph/ceph/pull/72729">72729</a>) and converting a cluster to cephadm (<a href="https://github.com/ceph/ceph/pull/72640">72640</a>). The two drafts are checked and put up for review in January.</li>
+            <li>A correction to the block device quick start merged on 3 December (<a href="https://github.com/ceph/ceph/pull/74794">74794</a>).</li>
+            <li>Still to do: door pages for Operate, Storage services, Reference and Develop in January, and the Troubleshoot door page, which is also the troubleshooting hub, in early February. Each service's pages are grouped by what the reader is doing, then Learn and Look Up, as on the Block page.</li>
+            <li>Moved to step 4: the build change that adds an index and a plain-text copy of each page.</li>
           </ul>
         </div>
       </div>
       <div class="step now">
-        <div class="when">Step 2 · Nov to Dec 2026</div>
+        <div class="when">Step 2 · Nov 2026 to Mar 2027</div>
         <div>
-          <h3>First service rebuilt: Block, three pages ready</h3>
+          <h3>First service rebuilt: Block, corrections done</h3>
           <ul>
-            <li>Mapping the Block pages on 1 November turned up errors on the live pages, so I put the corrections first. Two of the three corrections PRs merged on 23 November (<a href="https://github.com/ceph/ceph/pull/73369">73369</a>, <a href="https://github.com/ceph/ceph/pull/73370">73370</a>). The third, on the NVMe-oF gateway pages, is in review (<a href="https://github.com/ceph/ceph/pull/73368">73368</a>), and so is a small one for three errors found since (<a href="https://github.com/ceph/ceph/pull/74188">74188</a>).</li>
-            <li>Four pages will be the worked examples for the rest. They are the Block door page, a concept page on exclusive locks, a reference page on the librbd settings, and a procedure page on the kernel module. I am reshaping them in place, so none is split, moved or retired. The first three are ready and will go up for review once <a href="https://github.com/ceph/ceph/pull/74188">74188</a> merges. The fourth waits for <a href="https://github.com/ceph/ceph/pull/74150">74150</a>, which changes the same page.</li>
-            <li>The other 39 Block pages follow in the same shape. I brought their map up to date on 23 November, after the corrections merged. It found more errors on the live pages, so four more corrections PRs went up for review on 24 November. Three of them merged on 26 November (<a href="https://github.com/ceph/ceph/pull/74228">74228</a>, <a href="https://github.com/ceph/ceph/pull/74229">74229</a> and <a href="https://github.com/ceph/ceph/pull/74231">74231</a>), and the fourth (<a href="https://github.com/ceph/ceph/pull/74230">74230</a>) is waiting for a last approval. <a href="https://github.com/ceph/ceph/pull/73368">73368</a> gained three more fixes, and a fifth PR, for the iSCSI gateway pages, is in draft (<a href="https://github.com/ceph/ceph/pull/74310">74310</a>).</li>
-          </ul>
-        </div>
-      </div>
-      <div class="step now">
-        <div class="when">Step 3 · Q1 2027</div>
-        <div>
-          <h3>The other services and Operate: Operate corrections mostly merged</h3>
-          <ul>
-            <li>Operate (72 pages) was mapped on 14 October. Before reshaping it, I am correcting what is wrong first, a batch at a time, with every command checked against the source.</li>
-            <li>So far 54 pages have been checked: at least 490 distinct errors found, at least 104 of them commands that fail or do harm.</li>
-            <li>Of the 31 corrections PRs, 27 have merged and two are in review. The other two were closed. Cache tiering is deprecated, so its page is not worth correcting. The stretch mode page was rewritten on main and already covers most of the fixes, so they went to the release branches, where the old page still lives (<a href="https://github.com/ceph/ceph/pull/74301">74301</a>, <a href="https://github.com/ceph/ceph/pull/74302">74302</a> and <a href="https://github.com/ceph/ceph/pull/74303">74303</a>). All three are approved and are waiting to be merged.</li>
+            <li>All 10 correction PRs have merged, the last on 3 December: <a href="https://github.com/ceph/ceph/pull/73369">73369</a>, <a href="https://github.com/ceph/ceph/pull/73370">73370</a>, <a href="https://github.com/ceph/ceph/pull/74228">74228</a> to <a href="https://github.com/ceph/ceph/pull/74231">74231</a>, <a href="https://github.com/ceph/ceph/pull/74310">74310</a>, <a href="https://github.com/ceph/ceph/pull/73368">73368</a>, <a href="https://github.com/ceph/ceph/pull/74188">74188</a> and <a href="https://github.com/ceph/ceph/pull/74741">74741</a>.</li>
+            <li>Three of the four worked examples are live: the Block page (<a href="https://github.com/ceph/ceph/pull/74511">74511</a>), and the exclusive locks and librbd settings pages (<a href="https://github.com/ceph/ceph/pull/74510">74510</a>). The fourth, the kernel module page, goes up in December.</li>
+            <li>The rest of Block follows the proposal's split. In December the other 29 pages gain a page type and a one-line description in one batch. From January to March I rewrite the 12 marked Block pages in three groups. This replaces what I wrote here on 26 November, that the other 39 Block pages would follow in the same shape.</li>
           </ul>
         </div>
       </div>
       <div class="step">
-        <div class="when">Step 4 · Q2 2027</div>
+        <div class="when">Step 3 · Apr 2027 to Jan 2029</div>
+        <div>
+          <h3>The other services and Operate: Operate corrections mostly merged</h3>
+          <ul>
+            <li>Operate (72 pages in the door map) was mapped on 14 October. I then checked 54 of its pages against the source and sent corrections a batch at a time.</li>
+            <li>So far 54 pages have been checked: at least 490 distinct errors found, at least 104 of them commands that fail or do harm.</li>
+            <li>Of the 31 correction PRs, 28 have merged, one is in review (<a href="https://github.com/ceph/ceph/pull/72867">72867</a>) and two were closed. The Squid copy of the stretch mode fixes (<a href="https://github.com/ceph/ceph/pull/74301">74301</a>) was closed unmerged after Squid's end of life, and <a href="https://github.com/ceph/ceph/pull/74302">74302</a> and <a href="https://github.com/ceph/ceph/pull/74303">74303</a> are approved and waiting to be merged. A correction to the DNS lookup page (<a href="https://github.com/ceph/ceph/pull/74798">74798</a>) is in review. Both <a href="https://github.com/ceph/ceph/pull/72867">72867</a> and <a href="https://github.com/ceph/ceph/pull/74798">74798</a> went up before the change of 3 December, and I will see them through.</li>
+            <li>I no longer check the remaining 18 Operate pages as a separate step. Five of them are marked for rewriting and are checked then. The rest gain a description with the other user-facing pages in April and May 2027.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="step">
+        <div class="when">Step 4 · Jun to Oct 2027</div>
         <div>
           <h3>Finish and lock it in: not started</h3>
+          <ul>
+            <li>Now due by 31 October 2027, before the long rewrites in step 3. Related work by another contributor merged on 30 November: the docs build now fails on any warning, and a link check runs.</li>
+          </ul>
         </div>
       </div>
     </div>
@@ -237,17 +287,17 @@
     <div class="shead"><span class="n">Next</span><h2>What comes next</h2></div>
     <div class="prose">
       <ol>
-        <li>Land what is in review, and check the live pages after each batch merges.</li>
-        <li>Put the Block worked examples up for review, then rebuild the other Block pages in the same shape.</li>
-        <li>Check the remaining 18 Operate pages, then reshape the section.</li>
-        <li>Finish step 1: the five door pages and the troubleshooting hub.</li>
+        <li>Land what is in review (<a href="https://github.com/ceph/ceph/pull/72867">72867</a>, <a href="https://github.com/ceph/ceph/pull/74798">74798</a>), and check the live pages after each merge.</li>
+        <li>December: the kernel module page, and the other 29 Block pages described in one batch.</li>
+        <li>January: the two Deploy drafts, four door pages and the first Block group, basic commands and snapshots.</li>
+        <li>February: the troubleshooting hub. On 15 February I measure what the first description batch and the first Block group took, and put the reset dates here by 28 February.</li>
       </ol>
     </div>
   </section>
 
   <footer>
-    <span>Emmanuel Ameh · Updated 26 November 2026</span>
-    <span>Figures checked against ceph/ceph main at 312b3394e55 on 26 November 2026, counting pull requests opened since the proposal of 14 September · <a href="../">The proposal</a> · <a href="https://github.com/eameh-LF/ceph-docs-rebuild">Source</a></span>
+    <span>Emmanuel Ameh · Updated 4 December 2026</span>
+    <span>Figures checked against ceph/ceph main at a468e45a971 on 3 December 2026, counting pull requests opened since the proposal of 14 September · <a href="../">The proposal</a> · <a href="https://github.com/eameh-LF/ceph-docs-rebuild">Source</a></span>
   </footer>
 </div>
 </body>
