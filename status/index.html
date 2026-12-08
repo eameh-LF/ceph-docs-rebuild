@@ -193,6 +193,7 @@
         <li>I keep no more than four of my PRs open on main at once, drafts and correction PRs included, and I open each new one ready for review. I answer review comments within two working days. I set aside one fixed day a week for side work, such as reviews of other people's PRs, release-branch copies and reporting.</li>
       </ul>
       <p>Two correction PRs went up before this change, <a href="https://github.com/ceph/ceph/pull/72867">72867</a> and <a href="https://github.com/ceph/ceph/pull/74798">74798</a>, and I will see them through.</p>
+      <p><b>Changed on 8 December.</b> The Deploy and Operate pages that are not marked for rewriting gain their page type and description from December 2026, not in April and May 2027. A description batch is a PR that only adds page types and descriptions. It leaves the page text as it is, so it does not count towards the limit of four, and I keep one batch open at a time.</p>
       <p><b>What I no longer do.</b> I no longer check every page against the source before I touch it. That was the second pass. A page now gets a full check only when it is rewritten. By the end, about 193 of the 616 door map pages will have had one, against 131 so far. Describing a page does not include a check against the source, so this page counts pages described separately from pages rewritten. Today 22 door map pages are rewritten and nine are described. I have also written six new pages.</p>
       <p>Some of the proposal's other promises change. No page moves behind a redirect: each stays where it is and is listed under its door. The iSCSI pages keep their warning until the gateway leaves the code, instead of becoming one retirement page now. The page shape check in the build is dropped. Merging the upgrade steps, publishing options and commands as data, and reference generated from the code are deferred, with no date yet. Each step in the proposal's rollout names its changes.</p>
       <p><b>New dates.</b></p>
@@ -211,7 +212,7 @@
     <div class="prose">
       <p>Step 4 now ends before the rewrites in step 3, as the sidebar, the build check and the index need pages described, not rewritten.</p>
       <p>The rewriting dates assume 3,000 lines of old text rewritten a month. From mid-September to mid-October I managed 3,400 to 4,000 a month, but the pages left are about three times as long on average, and most have never been checked. The description dates assume 10 pages a working day, which I have not yet timed. Both assume four days a week on the plan, with December and August as half months. Each date has a margin of two to five weeks, and time saved early carries forward. Since late November, side work has taken a third or more of my time, so these dates hold only if I keep it to one day a week. At a third, every date from step 2 slips, and the end moves to about May 2029. At half, it moves out by more than a year.</p>
-      <p><b>Checkpoint.</b> On 15 February 2027, once the first description batch and the first Block group have merged, I measure what they took. I also measure how much of my time went to side work, and how long PRs waited for a first review. Then I reset every later date once, in either direction, and put the new dates here by 28 February 2027. Both samples are Block pages checked in November, so I also time the first File batch in April and the first troubleshooting group in the autumn. If either runs more than a quarter slower, I say so here, with the dates it moves.</p>
+      <p><b>Checkpoint.</b> On 15 February 2027, once the Block description batch and the first Block group have merged, I measure what they took. I also measure how much of my time went to side work, and how long PRs waited for a first review. Then I reset every later date once, in either direction, and put the new dates here by 28 February 2027. Both samples are Block pages checked in November, so I also time the first File batch in April and the first troubleshooting group in the autumn. If either runs more than a quarter slower, I say so here, with the dates it moves.</p>
       <p><b>What you will see.</b></p>
       <ul>
         <li>By 28 February 2027: each of the seven ways in on docs.ceph.com opens a door page, and Troubleshoot opens one page that takes you from a symptom to the page that deals with it.</li>
@@ -267,8 +268,8 @@
             <li>Operate (72 pages in the door map) was mapped on 14 October. I then checked 54 of its pages against the source and sent corrections a batch at a time.</li>
             <li>So far 54 pages have been checked: at least 490 distinct errors found, at least 104 of them commands that fail or do harm.</li>
             <li>Of the 31 correction PRs, 28 have merged, one is in review (<a href="https://github.com/ceph/ceph/pull/72867">72867</a>) and two were closed. The Squid copy of the stretch mode fixes (<a href="https://github.com/ceph/ceph/pull/74301">74301</a>) was closed unmerged after Squid's end of life, and <a href="https://github.com/ceph/ceph/pull/74302">74302</a> and <a href="https://github.com/ceph/ceph/pull/74303">74303</a> are approved and waiting to be merged. A correction to the DNS lookup page (<a href="https://github.com/ceph/ceph/pull/74798">74798</a>) is in review. Both <a href="https://github.com/ceph/ceph/pull/72867">72867</a> and <a href="https://github.com/ceph/ceph/pull/74798">74798</a> went up before the change of 3 December, and I will see them through.</li>
-            <li>I no longer check the remaining 18 Operate pages as a separate step. Five of them are marked for rewriting and are checked then. The rest gain a description with the other user-facing pages in April and May 2027.</li>
-            <li>On 8 December I wrote and checked a page type and a one-line description for 44 Operate pages, with their text left as it is. They are not up for review yet.</li>
+            <li>I no longer check the remaining 18 Operate pages as a separate step. Five of them are marked for rewriting and are checked then. The rest gain a description with the other Operate pages, from December 2026.</li>
+            <li>On 8 December I wrote and checked a page type and a one-line description for 44 Operate pages, with their text left as it is. They are not up for review yet, and go up in two batches, one at a time.</li>
           </ul>
         </div>
       </div>
@@ -289,9 +290,9 @@
     <div class="prose">
       <ol>
         <li>Land what is in review (<a href="https://github.com/ceph/ceph/pull/72867">72867</a>, <a href="https://github.com/ceph/ceph/pull/74798">74798</a>), and check the live pages after each merge.</li>
-        <li>December: the kernel module page, and the other 29 Block pages described in one batch.</li>
+        <li>December: the kernel module page, the other 29 Block pages described in one batch, and the first Deploy and Operate description batches. The description batches go up one at a time.</li>
         <li>January: the two Deploy drafts, four door pages and the first Block group, basic commands and snapshots.</li>
-        <li>February: the troubleshooting hub. On 15 February I measure what the first description batch and the first Block group took, and put the reset dates here by 28 February.</li>
+        <li>February: the troubleshooting hub. On 15 February I measure what the Block description batch and the first Block group took, and put the reset dates here by 28 February.</li>
       </ol>
     </div>
   </section>
