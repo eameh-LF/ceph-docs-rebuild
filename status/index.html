@@ -172,10 +172,10 @@
 <body>
 <div class="wrap">
   <header class="mast">
-    <div class="eyebrow">Ceph documentation · Progress · 9 December 2026</div>
+    <div class="eyebrow">Ceph documentation · Progress · 14 December 2026</div>
     <h1>Where the <span class="v">rebuild</span> stands</h1>
     <div class="meta">
-      <span><b>Updated</b> 9 December 2026</span>
+      <span><b>Updated</b> 14 December 2026</span>
       <span><b>The plan:</b> dates revised on 3 December 2026, see the <a href="../">proposal</a> and the <a href="../door-map/">door map</a></span>
     </div>
   </header>
@@ -227,10 +227,10 @@
   </section>
 
   <div class="strip">
-    <div><b>58</b>pull requests merged</div>
-    <div><b>16</b>open, none of them drafts</div>
+    <div><b>62</b>pull requests merged</div>
+    <div><b>12</b>open, none of them drafts</div>
     <div><b>22</b>pages rewritten, plus six new</div>
-    <div><b>9</b>pages described</div>
+    <div><b>81</b>pages described</div>
   </div>
 
   <section>
@@ -242,9 +242,9 @@
           <ul>
             <li>The landing page offers seven ways in, each pointing at the pages where they already sit. Every existing link still works.</li>
             <li>Door 1, Start Here, is live (<a href="https://github.com/ceph/ceph/pull/71882">PR 71882</a>, with a follow-up in <a href="https://github.com/ceph/ceph/pull/72214">72214</a>). That change rewrote seven pages, described the nine architecture pages and added six new ones. On 8 December another contributor's quick start for the RADOS Gateway merged (<a href="https://github.com/ceph/ceph/pull/74514">74514</a>). I reviewed it before it went in.</li>
-            <li>Door 2, Deploy, is mostly in. The install pages are live (four PRs and a follow-up, <a href="https://github.com/ceph/ceph/pull/72564">72564</a>). So are the corrected cephadm install and upgrade pages (<a href="https://github.com/ceph/ceph/pull/72639">72639</a>) and the rewritten client setup and compatibility pages (<a href="https://github.com/ceph/ceph/pull/72641">72641</a>). On 8 December I checked the last two rewrites against the source again, added their corrections and put them up for review: deploying a new cluster (<a href="https://github.com/ceph/ceph/pull/72729">72729</a>) and converting a cluster to cephadm (<a href="https://github.com/ceph/ceph/pull/72640">72640</a>). The same day I put up for review a page type and a one-line description for four more Deploy pages (<a href="https://github.com/ceph/ceph/pull/74957">74957</a>).</li>
+            <li>Door 2, Deploy, is mostly in. The install pages are live (four PRs and a follow-up, <a href="https://github.com/ceph/ceph/pull/72564">72564</a>). So are the corrected cephadm install and upgrade pages (<a href="https://github.com/ceph/ceph/pull/72639">72639</a>) and the rewritten client setup and compatibility pages (<a href="https://github.com/ceph/ceph/pull/72641">72641</a>). On 8 December I checked the last two rewrites against the source again, added their corrections and put them up for review: deploying a new cluster (<a href="https://github.com/ceph/ceph/pull/72729">72729</a>) and converting a cluster to cephadm (<a href="https://github.com/ceph/ceph/pull/72640">72640</a>). The same day I put up for review a page type and a one-line description for four more Deploy pages (<a href="https://github.com/ceph/ceph/pull/74957">74957</a>). That batch merged on 14 December, so 18 of the 21 Deploy pages are now in the new shape. The first review points on the two rewrites came on 10 and 11 December, and I am answering them.</li>
             <li>A correction to the block device quick start merged on 3 December (<a href="https://github.com/ceph/ceph/pull/74794">74794</a>).</li>
-            <li>On 8 December I put the door pages for Operate, Storage services, Reference and Develop up for review (<a href="https://github.com/ceph/ceph/pull/74956">74956</a>). The plan gives them January, so they are early. Each service's pages are grouped by what the reader is doing, then Learn and Look Up, as on the Block page.</li>
+            <li>On 8 December I put the door pages for Operate, Storage services, Reference and Develop up for review (<a href="https://github.com/ceph/ceph/pull/74956">74956</a>). The plan gives them January, so they are early. Each service's pages are grouped by what the reader is doing, then Learn and Look Up, as on the Block page. A first review point came on 11 December, and I am answering it.</li>
             <li>Still to do: the Troubleshoot door page, which is also the troubleshooting hub, in early February.</li>
             <li>Moved to step 4: the build change that adds an index and a plain-text copy of each page.</li>
           </ul>
@@ -256,9 +256,9 @@
           <h3>First service rebuilt: Block, corrections done</h3>
           <ul>
             <li>All 10 correction PRs have merged, the last on 3 December: <a href="https://github.com/ceph/ceph/pull/73369">73369</a>, <a href="https://github.com/ceph/ceph/pull/73370">73370</a>, <a href="https://github.com/ceph/ceph/pull/74228">74228</a> to <a href="https://github.com/ceph/ceph/pull/74231">74231</a>, <a href="https://github.com/ceph/ceph/pull/74310">74310</a>, <a href="https://github.com/ceph/ceph/pull/73368">73368</a>, <a href="https://github.com/ceph/ceph/pull/74188">74188</a> and <a href="https://github.com/ceph/ceph/pull/74741">74741</a>.</li>
-            <li>Three of the four worked examples are live: the Block page (<a href="https://github.com/ceph/ceph/pull/74511">74511</a>), and the exclusive locks and librbd settings pages (<a href="https://github.com/ceph/ceph/pull/74510">74510</a>). The fourth, the kernel module page, went up for review on 8 December (<a href="https://github.com/ceph/ceph/pull/74960">74960</a>).</li>
-            <li>The rest of Block follows the proposal's split. On 8 December I put up for review the batch that gives the other 29 pages a page type and a one-line description (<a href="https://github.com/ceph/ceph/pull/74955">74955</a>). From December to March I rewrite the 12 marked Block pages in three groups. This replaces what I wrote here on 26 November, that the other 39 Block pages would follow in the same shape.</li>
-            <li>On 8 December eight of the 12 went up for review: the basic commands and snapshots pages (<a href="https://github.com/ceph/ceph/pull/74961">74961</a>), the mirroring and encryption pages (<a href="https://github.com/ceph/ceph/pull/74962">74962</a>), and the two cache pages, the Kubernetes page and the Nomad page (<a href="https://github.com/ceph/ceph/pull/74963">74963</a>). Four are still to write: the two hub pages, live migration and Windows.</li>
+            <li>Three of the four worked examples are live: the Block page (<a href="https://github.com/ceph/ceph/pull/74511">74511</a>), and the exclusive locks and librbd settings pages (<a href="https://github.com/ceph/ceph/pull/74510">74510</a>). The fourth, the kernel module page, went up for review on 8 December (<a href="https://github.com/ceph/ceph/pull/74960">74960</a>). It was approved on 10 December with two review points, which I am answering.</li>
+            <li>The rest of Block follows the proposal's split. On 8 December I put up for review the batch that gives the other 29 pages a page type and a one-line description (<a href="https://github.com/ceph/ceph/pull/74955">74955</a>). It merged on 14 December, so 30 of the 43 Block pages are now in the new shape. From December to March I rewrite the 12 marked Block pages in three groups. This replaces what I wrote here on 26 November, that the other 39 Block pages would follow in the same shape.</li>
+            <li>On 8 December eight of the 12 went up for review: the basic commands and snapshots pages (<a href="https://github.com/ceph/ceph/pull/74961">74961</a>), the mirroring and encryption pages (<a href="https://github.com/ceph/ceph/pull/74962">74962</a>), and the two cache pages, the Kubernetes page and the Nomad page (<a href="https://github.com/ceph/ceph/pull/74963">74963</a>). The first reviews of all eight came on 10 and 11 December, and I am answering them. Four are still to write: the two hub pages, live migration and Windows.</li>
           </ul>
         </div>
       </div>
@@ -269,9 +269,10 @@
           <ul>
             <li>Operate (72 pages in the door map) was mapped on 14 October. I then checked 54 of its pages against the source and sent corrections a batch at a time.</li>
             <li>So far 54 pages have been checked: at least 490 distinct errors found, at least 104 of them commands that fail or do harm.</li>
-            <li>Of the 31 correction PRs, 29 have merged and two were closed. The last, for the telemetry, crash and six other Manager module pages (<a href="https://github.com/ceph/ceph/pull/72867">72867</a>), merged on 8 December. Its eight pages are live, and my live check after the merge was clean. The Squid copy of the stretch mode fixes (<a href="https://github.com/ceph/ceph/pull/74301">74301</a>) was closed unmerged after Squid's end of life, and <a href="https://github.com/ceph/ceph/pull/74302">74302</a> and <a href="https://github.com/ceph/ceph/pull/74303">74303</a> are approved and waiting to be merged. A correction to the DNS lookup page (<a href="https://github.com/ceph/ceph/pull/74798">74798</a>) is in review. It went up before the change of 3 December, and I will see it through.</li>
+            <li>Of the 31 correction PRs, 29 have merged and two were closed. The last, for the telemetry, crash and six other Manager module pages (<a href="https://github.com/ceph/ceph/pull/72867">72867</a>), merged on 8 December. Its eight pages are live, and my live check after the merge was clean. The Squid copy of the stretch mode fixes (<a href="https://github.com/ceph/ceph/pull/74301">74301</a>) was closed unmerged after Squid's end of life, and <a href="https://github.com/ceph/ceph/pull/74302">74302</a> and <a href="https://github.com/ceph/ceph/pull/74303">74303</a> are approved and waiting to be merged. A correction to the DNS lookup page (<a href="https://github.com/ceph/ceph/pull/74798">74798</a>) was approved on 12 December, with one wording point that I am settling before it merges. It went up before the change of 3 December, and I will see it through.</li>
             <li>I no longer check the remaining 18 Operate pages as a separate step. Five of them are marked for rewriting and are checked then. The rest gain a description with the other Operate pages, from December 2026.</li>
             <li>On 8 December I wrote and checked a page type and a one-line description for 44 Operate pages, with their text left as it is. I put them up for review the same day in two batches (<a href="https://github.com/ceph/ceph/pull/74958">74958</a>, <a href="https://github.com/ceph/ceph/pull/74959">74959</a>). The same day I wrote and checked the same for the eight Manager module pages that <a href="https://github.com/ceph/ceph/pull/72867">72867</a> corrected. They went up for review on 9 December (<a href="https://github.com/ceph/ceph/pull/75004">75004</a>).</li>
+            <li>The first two batches have merged: <a href="https://github.com/ceph/ceph/pull/74959">74959</a> on 12 December and <a href="https://github.com/ceph/ceph/pull/74958">74958</a> on 14 December. So 41 of the 72 Operate pages are now in the new shape. The Manager batch has one review point, which I am answering.</li>
           </ul>
         </div>
       </div>
@@ -292,7 +293,7 @@
     <div class="prose">
       <ol>
         <li>Land what is in review, and check the live pages after each merge.</li>
-        <li>December: the kernel module page, the two Deploy rewrites, the eight Block pages already written, the other 29 Block pages described in one batch, the Deploy description batch and the two Operate description batches. All of them went up for review on 8 December. A third Operate batch, the eight Manager module pages, went up on 9 December.</li>
+        <li>December: the kernel module page, the two Deploy rewrites, the eight Block pages already written, the other 29 Block pages described in one batch, the Deploy description batch and the two Operate description batches. All of them went up for review on 8 December. A third Operate batch, the eight Manager module pages, went up on 9 December. Four of the description batches have merged since: one Operate batch on 12 December, and the Deploy batch, the other Operate batch and the Block batch on 14 December. The rest have had their first reviews.</li>
         <li>January: four door pages. They went up for review on 8 December, ahead of this date.</li>
         <li>February: the troubleshooting hub. On 15 February I measure what the Block description batch and the first Block group took, and put the reset dates here by 28 February.</li>
       </ol>
@@ -300,8 +301,8 @@
   </section>
 
   <footer>
-    <span>Emmanuel Ameh · Updated 9 December 2026</span>
-    <span>Figures checked against ceph/ceph main at e4cd1ff25e4 on 9 December 2026, counting pull requests opened since the proposal of 14 September · <a href="../">The proposal</a> · <a href="https://github.com/eameh-LF/ceph-docs-rebuild">Source</a></span>
+    <span>Emmanuel Ameh · Updated 14 December 2026</span>
+    <span>Figures checked against ceph/ceph main at 7e263aeb20a on 14 December 2026, counting pull requests opened since the proposal of 14 September · <a href="../">The proposal</a> · <a href="https://github.com/eameh-LF/ceph-docs-rebuild">Source</a></span>
   </footer>
 </div>
 </body>
