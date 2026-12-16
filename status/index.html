@@ -172,10 +172,10 @@
 <body>
 <div class="wrap">
   <header class="mast">
-    <div class="eyebrow">Ceph documentation · Progress · 15 December 2026</div>
+    <div class="eyebrow">Ceph documentation · Progress · 16 December 2026</div>
     <h1>Where the <span class="v">rebuild</span> stands</h1>
     <div class="meta">
-      <span><b>Updated</b> 15 December 2026</span>
+      <span><b>Updated</b> 16 December 2026</span>
       <span><b>The plan:</b> dates revised on 3 December 2026, see the <a href="../">proposal</a> and the <a href="../door-map/">door map</a></span>
     </div>
   </header>
@@ -275,7 +275,8 @@
             <li>All three batches have merged: <a href="https://github.com/ceph/ceph/pull/74959">74959</a> on 12 December, and <a href="https://github.com/ceph/ceph/pull/74958">74958</a> and <a href="https://github.com/ceph/ceph/pull/75004">75004</a> on 14 December. The Manager batch had one review point, which I answered on 14 December before it was approved.</li>
             <li>On 14 December I put up for review the first rewrites of the Operate pages marked for rewriting: the Ceph Storage Cluster hub, Configuring Ceph, the cluster monitoring page and the user management page (<a href="https://github.com/ceph/ceph/pull/75343">75343</a>). Five more followed the same day: the cephadm pages on service management, operations, host management, monitoring services and the OSD service (<a href="https://github.com/ceph/ceph/pull/75350">75350</a>). The plan gives these rewrites a later date, so they are early. The cephadm pages were approved and merged the same day. With the three description batches, that brought Operate to 54 of its 72 pages in the new shape. The first four rewrites were approved and merged on 15 December, so 58 of the 72 Operate pages are now in the new shape.</li>
             <li>On 15 December I put up for review the rewrites of two more Operate pages, Placement Groups and CRUSH Maps (<a href="https://github.com/ceph/ceph/pull/75394">75394</a>). Neither page had been checked against the source before, so the rewrite is also their check, and it carries the corrections. Nine other open PRs change lines on these two pages, and I left those lines word for word. The Pools page waits, because many other open PRs change it.</li>
-            <li>On 15 December I put up for review the fixes from a first scan of the File pages for harmful errors, meaning a command or step that fails or does damage (<a href="https://github.com/ceph/ceph/pull/75367">75367</a>). The scan read all 61 File pages and found 18 such errors on 11 pages. The PR corrects 17 of them on ten pages. The last waits, because another open PR changes the same line. The plan gives this scan a later date, so it is early. The first review came the same day and asked for changes. I answered it the same day with a follow-up commit, and it waits for a new review.</li>
+            <li>On 15 December I put up for review the fixes from a first scan of the File pages for harmful errors, meaning a command or step that fails or does damage (<a href="https://github.com/ceph/ceph/pull/75367">75367</a>). The scan read all 61 File pages and found 18 such errors on 11 pages. The PR corrects 17 of them on ten pages. The last waits, because another open PR changes the same line. The plan gives this scan a later date, so it is early. The first review came the same day and asked for changes. I answered it the same day with a follow-up commit. The reviewer came back with two further points on 16 December, which I am answering.</li>
+            <li>On 16 December I ran the same scan on the Object pages. It read all 79 of them, and the fixes are being prepared.</li>
           </ul>
         </div>
       </div>
@@ -304,7 +305,7 @@
   </section>
 
   <footer>
-    <span>Emmanuel Ameh · Updated 15 December 2026</span>
+    <span>Emmanuel Ameh · Updated 16 December 2026</span>
     <span>Figures checked against ceph/ceph main at 27dbfbb50df on 15 December 2026, counting pull requests opened since the proposal of 14 September · <a href="../">The proposal</a> · <a href="https://github.com/eameh-LF/ceph-docs-rebuild">Source</a></span>
   </footer>
 </div>
