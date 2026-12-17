@@ -172,10 +172,10 @@
 <body>
 <div class="wrap">
   <header class="mast">
-    <div class="eyebrow">Ceph documentation · Progress · 16 December 2026</div>
+    <div class="eyebrow">Ceph documentation · Progress · 17 December 2026</div>
     <h1>Where the <span class="v">rebuild</span> stands</h1>
     <div class="meta">
-      <span><b>Updated</b> 16 December 2026</span>
+      <span><b>Updated</b> 17 December 2026</span>
       <span><b>The plan:</b> dates revised on 3 December 2026, see the <a href="../">proposal</a> and the <a href="../door-map/">door map</a></span>
     </div>
   </header>
@@ -245,7 +245,7 @@
             <li>Door 2, Deploy, is mostly in. The install pages are live (four PRs and a follow-up, <a href="https://github.com/ceph/ceph/pull/72564">72564</a>). So are the corrected cephadm install and upgrade pages (<a href="https://github.com/ceph/ceph/pull/72639">72639</a>) and the rewritten client setup and compatibility pages (<a href="https://github.com/ceph/ceph/pull/72641">72641</a>). On 8 December I checked the last two rewrites against the source again, added their corrections and put them up for review: deploying a new cluster (<a href="https://github.com/ceph/ceph/pull/72729">72729</a>) and converting a cluster to cephadm (<a href="https://github.com/ceph/ceph/pull/72640">72640</a>). The same day I put up for review a page type and a one-line description for four more Deploy pages (<a href="https://github.com/ceph/ceph/pull/74957">74957</a>). That batch merged on 14 December. The first review points on the two rewrites came on 10 and 11 December. I answered the point on the first on 14 December. I rebased the second on 14 December, with its review points answered in a follow-up commit. Both rewrites were approved later that day and merged that evening, so 20 of the 21 Deploy pages are now in the new shape.</li>
             <li>A correction to the block device quick start merged on 3 December (<a href="https://github.com/ceph/ceph/pull/74794">74794</a>).</li>
             <li>On 8 December I put the door pages for Operate, Storage services, Reference and Develop up for review (<a href="https://github.com/ceph/ceph/pull/74956">74956</a>). The plan gives them January, so they are early. Each service's pages are grouped by what the reader is doing, then Learn and Look Up, as on the Block page. A first review point came on 11 December, and I answered it on 14 December. The door pages were approved later that day and merged that evening.</li>
-            <li>Still to do: the Troubleshoot door page, which is also the troubleshooting hub, in early February.</li>
+            <li>Still to do: the Troubleshoot door page, which is also the troubleshooting hub, in early February. I started on it on 17 December, by listing every troubleshooting section in the docs.</li>
             <li>Moved to step 4: the build change that adds an index and a plain-text copy of each page.</li>
           </ul>
         </div>
@@ -277,6 +277,8 @@
             <li>On 15 December I put up for review the rewrites of two more Operate pages, Placement Groups and CRUSH Maps (<a href="https://github.com/ceph/ceph/pull/75394">75394</a>). Neither page had been checked against the source before, so the rewrite is also their check, and it carries the corrections. Nine other open PRs change lines on these two pages, and I left those lines word for word. The Pools page waits, because many other open PRs change it.</li>
             <li>On 15 December I put up for review the fixes from a first scan of the File pages for harmful errors, meaning a command or step that fails or does damage (<a href="https://github.com/ceph/ceph/pull/75367">75367</a>). The scan read all 61 File pages and found 18 such errors on 11 pages. The PR corrects 17 of them on ten pages. The last waits, because another open PR changes the same line. The plan gives this scan a later date, so it is early. The first review came the same day and asked for changes. I answered it the same day with a follow-up commit. The reviewer came back with two further points on 16 December, which I am answering.</li>
             <li>On 16 December I ran the same scan on the Object pages. It read all 79 of them, and the fixes are being prepared.</li>
+            <li>On 17 December I ran the same scan on the Troubleshoot pages and the Kubernetes pages. It read all 11 Troubleshoot pages and found 18 harmful errors on five of them. The fixes are being checked. It also read the six Kubernetes pages.</li>
+            <li>On 17 December I also wrote a page type and a one-line description for 46 File pages, 58 Object pages and the six Kubernetes pages, with their text left as it is. They are being checked before they go up for review. The plan gives the File and Object descriptions a later date, so they are early.</li>
           </ul>
         </div>
       </div>
@@ -305,7 +307,7 @@
   </section>
 
   <footer>
-    <span>Emmanuel Ameh · Updated 16 December 2026</span>
+    <span>Emmanuel Ameh · Updated 17 December 2026</span>
     <span>Figures checked against ceph/ceph main at 27dbfbb50df on 15 December 2026, counting pull requests opened since the proposal of 14 September · <a href="../">The proposal</a> · <a href="https://github.com/eameh-LF/ceph-docs-rebuild">Source</a></span>
   </footer>
 </div>
